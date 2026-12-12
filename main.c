@@ -12,7 +12,6 @@ int power(int number, int pow)
 
 bool check_number(int number, int base)
 {
-    int temp;
     while (number > 0)
     {
         if ((number % 10) >= base)
@@ -41,9 +40,9 @@ int main()
     printf("To base : ");
     scanf("%d", &to_base);
 
-    if (to_base > 16)
+    if (to_base > 10)
     {
-        printf("This app can't calculate more than 16 :(");
+        printf("This app can't calculate more than 10 :(");
         return 0;
     }
 
